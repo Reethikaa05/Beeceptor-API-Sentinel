@@ -1,0 +1,24 @@
+{
+  "name": "beeceptor-callout-automation",
+  "version": "1.0.0",
+  "description": "End-to-end Playwright automation for Beeceptor's HTTP Callout (Proxy Rule) feature",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "PWDEBUG=1 playwright test --debug",
+    "report": "playwright show-report",
+    "install:browsers": "playwright install --with-deps chromium",
+    "demo": "DEMO_MODE=true playwright test --headed",
+    "demo:headless": "DEMO_MODE=true playwright test",
+    "demo:server": "node demo-app/server.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
